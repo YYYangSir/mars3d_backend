@@ -1,0 +1,29 @@
+{
+    "COMMON": {
+        "INFER_SAVE_TXT": "/home/yiyonghao/geoserver_data/worldview_prefix_usa/detection_result/detection",
+        "RELATION_TXT": "/home/yiyonghao/geoserver_data/worldview_prefix_usa/detection_result/relation",
+        "LOAD_FROM_TXT": "/home/software_storage/mltds-new/backend/mltds/static/mltds/load_txt/tmp"
+    },
+
+    "DETECTION": {
+        "AUTO_DETECTION_TASK_PATH": "/home/software_storage/mltds-new/backend/task_wachdog/task-xml/",
+        "AUTO_DETECTION_TASK_INPUT_MODE": "xml",
+        "IMAGE_FORMAT" : [".jpg", ".tiff", ".tif", ".png",".TIFF", ".TIF"],
+        "INFER_BASE_DIR" : "/home/software_storage/mltds-new/backend/mltds/static/mltds/detection",
+        "AVAILABLE_GPU_THRESH": 0.2
+    },
+
+    "TRAINING_CONFIG": {
+        "default_config_work_dir_path": "/share/jgh/MLTDS/mltds/backend/mltds/code/detection_and_classification/ckpt_work_dir",
+        "default_dataset_dir_will_remove_be_carefully": "/share/jgh/MLTDS/mltds/backend/mltds/code/detection_and_classification/delete_tmp_train_data",
+        "detection_train_nums_threshold": 1,
+        "classify_train_nums_threshold": 1,
+        "query_train_pre_time": 30,
+        "available_gpu_thresh": 0.2,
+        "train_gpu" : "0,1",
+        "listening_identifier": "listening_training_process(5444)"
+    }
+
+
+    
+}

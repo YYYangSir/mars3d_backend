@@ -1,0 +1,1 @@
+python manage.py celery worker --loglevel=info -Q high_priority

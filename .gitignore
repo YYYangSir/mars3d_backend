@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Django
+local_settings.py
+db.sqlite3
+media/
+staticfiles/
+
+# Environments
+.env
+venv/
+env/
+
+# Logs
+*.log
+
+# Byte-compiled / optimized / DLL files
+*.so
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
