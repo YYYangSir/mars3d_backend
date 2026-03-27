@@ -68,6 +68,9 @@ def get_events(request):
                     for event in data:
                         event_id += 1
                         
+                        # 安全获取坐标
+                        coords = event.get("coordinates") or {}
+                        
                         # 公共字段
                         event_data = {
                             "id": event_id,
@@ -78,7 +81,9 @@ def get_events(request):
                             "source": event.get("source", "未指定"),
                             "imagePaths": original_paths,  # 修改为多张图像路径数组
                             "detectionImagePath": detection_relative_path,
-                            "eventDir": os.path.basename(event_dir)
+                            "eventDir": os.path.basename(event_dir),
+                            "longitude": coords.get("longitude") if isinstance(coords, dict) else None,
+                            "latitude": coords.get("latitude") if isinstance(coords, dict) else None
                         }
                         
                         if event.get("type") == "Detection":
