@@ -24,3 +24,6 @@ env/
 .vscode/
 .idea/
 *.swp
+
+# Generated detection outputs (very large)
+mltds/static/mltds/detection/
