@@ -2,6 +2,7 @@
 __pycache__/
 *.py[cod]
 *$py.class
+*.pyo
 
 # Django
 local_settings.py
@@ -17,6 +18,11 @@ env/
 # Logs
 *.log
 
+# Node dependencies
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
 # Byte-compiled / optimized / DLL files
 *.so
 
@@ -27,3 +33,10 @@ env/
 
 # Generated detection outputs (very large)
 mltds/static/mltds/detection/
+
+# Common build/cache artifacts
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.DS_Store
